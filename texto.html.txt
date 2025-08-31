@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividades de Realimentación - Equidad e Igualdad</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+        .header h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        .header .subtitle {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        .activity {
+            margin-bottom: 30px;
+            page-break-inside: avoid;
+        }
+        .activity-number {
+            background-color: #3498db;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+        }
+        .question {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .answer {
+            margin-left: 20px;
+            text-align: justify;
+        }
+        .sub-activity {
+            margin-top: 15px;
+        }
+        .sub-activity h4 {
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 0.9em;
+            color: #7f8c8d;
+            border-top: 1px solid #bdc3c7;
+            padding-top: 10px;
+        }
+        @media print {
+            body {
+                padding: 0;
+            }
+            .activity {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ACTIVIDADES DE REALIMENTACIÓN</h1>
+        <p class="subtitle">Equidad e Igualdad de Género en el Marco Jurídico Nicaragüense</p>
+    </div>
+
+    <div class="content">
+        <div class="activity">
+            <div class="question">
+                <span class="activity-number">1</span>
+                De acuerdo al marco jurídico de nuestro país ¿Qué implica la equidad e igualdad?
+            </div>
+            <div class="answer">
+                <p>En el marco jurídico nicaragüense, la equidad e igualdad implican el reconocimiento y garantía de que todas las personas, sin distinción de sexo, género, etnia, religión o condición social, tienen los mismos derechos, oportunidades y acceso a recursos. La Constitución Política de Nicaragua establece en su artículo 27 el principio de igualdad ante la ley y prohíbe toda forma de discriminación.</p>
+                <p>La equidad se refiere a la justicia en el tratamiento y la distribución de recursos según las necesidades específicas de cada grupo, mientras que la igualdad se centra en garantizar los mismos derechos fundamentales para todos. Nicaragua ha desarrollado legislación específica como la Ley Integral contra la Violencia hacia las Mujeres (Ley 779) y la Ley de Igualdad de Derechos y Oportunidades (Ley 648) que buscan materializar estos principios.</p>
+            </div>
+        </div>
+
+        <div class="activity">
+            <div class="question">
+                <span class="activity-number">2</span>
+                ¿Qué importancia tiene que Nicaragua sea Estado parte de convenios, conferencias, pactos y tratados en materia de género?
+            </div>
+            <div class="answer">
+                <p>Que Nicaragua sea Estado parte de convenios, conferencias, pactos y tratados en materia de género tiene una importancia fundamental por varias razones:</p>
+                <ul>
+                    <li><strong>Compromiso internacional:</strong> Adquiere obligaciones jurídicas ante la comunidad internacional para implementar políticas públicas que promuevan la igualdad de género.</li>
+                    <li><strong>Marco normativo:</strong> Estos instrumentos internacionales complementan y fortalecen el marco jurídico nacional, proporcionando estándares y directrices para la elaboración de leyes y políticas.</li>
+                    <li><strong>Acceso a mecanismos de protección:</strong> Permite a las personas recurrir a instancias internacionales cuando los derechos reconocidos en estos tratados no sean garantizados a nivel nacional.</li>
+                    <li><strong>Cooperación internacional:</strong> Facilita el acceso a recursos técnicos y financieros para implementar programas y proyectos dirigidos a promover la equidad de género.</li>
+                    <li><strong>Avance social:</strong> Contribuye a la transformación de patrones culturales discriminatorios y al establecimiento de una sociedad más justa e igualitaria.</li>
+                </ul>
+                <p>Entre los tratados más importantes ratificados por Nicaragua se encuentran la Convención sobre la Eliminación de todas las Formas de Discriminación contra la Mujer (CEDAW) y la Convención Interamericana para Prevenir, Sancionar y Erradicar la Violencia contra la Mujer (Convención de Belém do Pará).</p>
+            </div>
+        </div>
+
+        <div class="activity">
+            <div class="question">
+                <span class="activity-number">3</span>
+                Menciono:
+            </div>
+            <div class="answer">
+                <div class="sub-activity">
+                    <h4>a. Tres comportamientos y actitudes que se deben cambiar para las relaciones de complementariedad entre los sexos opuestos.</h4>
+                    <ul>
+                        <li><strong>Roles de género estereotipados:</strong> La creencia de que existen actividades, profesiones o roles sociales "apropiados" para hombres y mujeres, limitando el desarrollo integral de las personas según su sexo.</li>
+                        <li><strong>Machismo y misoginia:</strong> Actitudes de superioridad masculina que menoscaban el valor, capacidades y contribuciones de las mujeres en los diferentes ámbitos sociales.</li>
+                        <li><strong>División inequitativa del trabajo doméstico y de cuidados:</strong> La asignación automática de las responsabilidades del hogar y cuidado de familiares a las mujeres, sin reconocer el valor de este trabajo ni promover la corresponsabilidad.</li>
+                    </ul>
+                </div>
+
+                <div class="sub-activity">
+                    <h4>b. Tres ejemplos de complementariedad entre mujeres y hombres.</h4>
+                    <ul>
+                        <li><strong>Toma de decisiones conjunta en la familia:</strong> Donde tanto el hombre como la mujer participan activamente en las decisiones importantes del hogar, considerando las perspectivas y necesidades de todos los miembros.</li>
+                        <li><strong>Entornos laborales diversos:</strong> Equipos de trabajo mixtos donde se valoran por igual las contribuciones, habilidades y enfoques tanto de hombres como de mujeres, enriqueciendo los procesos y resultados.</li>
+                        <li><strong>Participación política paritaria:</strong> Sistemas donde hombres y mujeres colaboran en la construcción de políticas públicas, asegurando que las necesidades e intereses de toda la población sean representados adecuadamente.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>Documento de actividades de realimentación - Equidad e igualdad de género</p>
+        <p>Basado en el marco jurídico de Nicaragua y los convenios internacionales ratificados</p>
+    </div>
+</body>
+</html>
